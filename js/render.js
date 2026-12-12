@@ -19,7 +19,7 @@
       age: (n) => `${n} ans`, born: (d) => `né le ${d}`, remote: "remote",
       profile: "Profil", skills: "Compétences", experience: "Expériences", early: "Débuts de carrière",
       education: "Formation", languages: "Langues", soft: "Savoir-être", lab: "Labo perso",
-      trainings: "Formations suivies :", back: "← cd ..", profileLbl: "profil :", langLbl: "langue :",
+      trainings: "Formations suivies :", back: "← Retour", profileLbl: "Profil", langLbl: "Langue",
       printHint: "PDF : A4, marges « Aucune », cocher « Graphiques d'arrière-plan » →", print: "🖨 Imprimer / PDF",
       titleSuffix: "CV",
     },
@@ -29,7 +29,7 @@
       age: (n) => `${n} years old`, born: (d) => `born ${d}`, remote: "remote",
       profile: "Profile", skills: "Skills", experience: "Experience", early: "Early career",
       education: "Education", languages: "Languages", soft: "Soft skills", lab: "Side projects",
-      trainings: "Training:", back: "← cd ..", profileLbl: "profile:", langLbl: "lang:",
+      trainings: "Training:", back: "← Back", profileLbl: "Profile", langLbl: "Language",
       printHint: "PDF: A4, margins “None”, tick “Background graphics” →", print: "🖨 Print / PDF",
       titleSuffix: "Resume",
     },
@@ -125,9 +125,8 @@
         <div class="id-block">
           ${id.photo ? `<img class="photo" src="${esc(id.photo)}" alt="">` : ""}
           <div>
-            <div class="prompt"><span class="ps1">${esc(id.handle)}:~$</span> whoami</div>
             <h1>${esc(id.firstName)} <span>${esc(id.lastName)}</span></h1>
-            <div class="job-title">${esc(p.title)}<span class="caret" aria-hidden="true"></span></div>
+            <div class="job-title">${esc(p.title)}</div>
             <p class="tagline">${md(p.tagline)}</p>
           </div>
         </div>
@@ -146,7 +145,7 @@
   function profile(p) {
     return h`
       <section class="block profile">
-        <h2><span class="hash">##</span> ${UI.profile}</h2>
+        <h2>${UI.profile}</h2>
         <p class="pitch">${md(p.pitch)}</p>
         <ul class="keywords">${t(p.keywords).map((k) => `<li>${esc(k)}</li>`)}</ul>
       </section>`;
@@ -161,7 +160,7 @@
     const hot = p.hot || p.focus.slice(0, 3);
     return h`
       <section class="block skills">
-        <h2><span class="hash">##</span> ${UI.skills}</h2>
+        <h2>${UI.skills}</h2>
         <div class="skill-grid">
           ${groups.map((g) => {
             const items = [...g.items].sort((a, b) => isFocus(b.tags, hot) - isFocus(a.tags, hot));
@@ -183,7 +182,7 @@
         <div class="exp-body">
           <div class="exp-head">
             <div>
-              <h3>${esc(e.role)} <span class="at">@</span> <span class="company">${esc(e.company)}</span></h3>
+              <h3>${esc(e.role)} <span class="at">–</span> <span class="company">${esc(e.company)}</span></h3>
               <div class="meta">${[e.sector, e.location, e.contract].map(t).filter(Boolean).map(esc).join(" · ")}</div>
             </div>
             <div class="dates">
@@ -208,11 +207,11 @@
     const early = D.experiences.filter((e) => e.era === "early");
     return h`
       <section class="block experiences">
-        <h2><span class="hash">##</span> ${UI.experience}</h2>
+        <h2>${UI.experience}</h2>
         ${main.map((e) => experience(e, p))}
       </section>
       <section class="block early">
-        <h3 class="sub"><span class="hash">###</span> ${UI.early} <small>2004 – 2011</small></h3>
+        <h3 class="sub">${UI.early} <small>2004 – 2011</small></h3>
         <ul class="early-list">
           ${early.map((e) => h`<li>
             ${logo(e, "logo-sm")}
@@ -227,7 +226,7 @@
     const lab = pickRelevant(D.lab, p);
     return h`
       <section class="block">
-        <h2><span class="hash">##</span> ${UI.education}</h2>
+        <h2>${UI.education}</h2>
         <ul class="edu">${D.education.map((ed) => h`<li>
           <span class="e-dates">${esc(ed.year)}</span>
           <div><b>${md(ed.title)}</b> <small>${esc(ed.school)}, ${esc(ed.location)}${ed.note ? " · " + esc(ed.note) : ""}</small></div>
@@ -235,15 +234,15 @@
       </section>
       <section class="bottom">
         <div class="block">
-          <h2><span class="hash">##</span> ${UI.languages}</h2>
+          <h2>${UI.languages}</h2>
           <ul class="langs">${D.languages.map((l) => `<li><b>${esc(l.name)}</b><small>${esc(l.level)}</small></li>`).join("")}</ul>
         </div>
         <div class="block">
-          <h2><span class="hash">##</span> ${UI.soft}</h2>
+          <h2>${UI.soft}</h2>
           <ul class="soft">${soft.map((s) => `<li>${md(s.text)}</li>`).join("")}</ul>
         </div>
         <div class="block lab">
-          <h2><span class="hash">##</span> ${UI.lab}</h2>
+          <h2>${UI.lab}</h2>
           <ul class="soft">${lab.map((l) => `<li>${md(l.text)}</li>`).join("")}</ul>
         </div>
       </section>`;
@@ -298,7 +297,6 @@
       <article class="card">
         <div class="card-top">
           <span class="card-ico">${esc(p.icon)}</span>
-          <code class="card-idx">cv[${i}]</code>
         </div>
         <h2>${esc(p.menuLabel.fr)}</h2>
         <p class="card-tag">${md(p.tagline.fr)}</p>

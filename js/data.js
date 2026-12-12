@@ -57,7 +57,6 @@ window.CV_DATA = {
     website: null,
     photo: null,                      // ex: "assets/photo.jpg"
     availability: { fr: "Ouvert aux opportunités · 100 % télétravail", en: "Open to opportunities · 100% remote" },
-    handle: "vincent@remote",         // pour le clin d'œil `$ whoami`
   },
 
   /* ------------------------------------------------------------------ */

@@ -14,7 +14,7 @@
   --accent-soft: #e4f4ef;
   --accent-2: #b45309;      /* ambre : prompt, dièses */
   --chip: #f3f5f8;
-  --mono: "JetBrains Mono", ui-monospace, "Cascadia Code", Consolas, monospace;
+  --mono: "Inter", system-ui, "Segoe UI", sans-serif;
   --sans: "Inter", system-ui, "Segoe UI", Roboto, Arial, sans-serif;
   --page-w: 210mm;
   --pad: 12mm;
