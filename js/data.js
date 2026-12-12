@@ -75,17 +75,18 @@ window.CV_DATA = {
     { value: { fr: "Public", en: "Public sector" }, label: { fr: "DILA, SIAAP, CNFPT, TIS", en: "4 public bodies" }, tags: ["public"] },
     { value: "Playwright", label: { fr: "tests E2E automatisés", en: "automated E2E tests" }, tags: ["qa"] },
     { value: "GitLab CI", label: { fr: "déployé dans 3 structures", en: "rolled out in 3 orgs" }, tags: ["devops"] },
-    { value: { fr: "Métier ↔ tech", en: "Business ↔ tech" }, label: { fr: "specs, formations, recettes", en: "specs, training, UAT" }, tags: ["client"] },
-    { value: { fr: "IA", en: "AI" }, label: { fr: "code, doc, specs", en: "code, docs, specs" }, tags: ["ai"] },
+    { value: { fr: "Métier ↔ tech", en: "Business ↔ tech" }, label: { fr: "specs écrites avec le métier", en: "specs written with the business" }, tags: ["client", "po", "pm", "agile"] },
+    { value: { fr: "3 orgas", en: "3 orgs" }, label: { fr: "conduite du changement GitLab", en: "GitLab change management" }, tags: ["client", "pm", "public"] },
+    { value: { fr: "1 dev + IA", en: "1 dev + AI" }, label: { fr: "un CRM complet en quelques semaines", en: "a full CRM in a few weeks" }, tags: ["ai", "dev", "lead"] },
   ],
 
   /* ------------------------------------------------------------------ */
   /* Qualités perso — le côté "geek sympa et curieux"                   */
   softSkills: [
     { text: { fr: "Curieux, je teste tout (IoT, IA, JAMstack…)", en: "Curious: I try everything (IoT, AI, JAMstack…)" }, tags: ["core"] },
-    { text: { fr: "Traducteur métier ↔ technique", en: "Translator between business and tech" }, tags: ["core"] },
+    { text: { fr: "Proche du métier : je le prends par la main, du besoin à la recette", en: "Close to the business: I guide them from needs to acceptance" }, tags: ["core"] },
     { text: { fr: "Autonome et organisé à distance", en: "Autonomous and well organised remotely" }, tags: ["core"] },
-    { text: { fr: "Pédagogue : formations Git / GitLab", en: "Good teacher: Git / GitLab training" }, tags: ["lead", "doc", "devops", "po", "client", "agile"] },
+    { text: { fr: "Pédagogue : conduite du changement, formations Git / GitLab", en: "Good teacher: change management, Git / GitLab training" }, tags: ["lead", "doc", "devops", "po", "client", "agile"] },
     { text: { fr: "Obsédé par la qualité et les tests", en: "Obsessed with quality and testing" }, tags: ["qa", "lead", "dev", "legacy"] },
     { text: { fr: "Rigueur et goût pour les données", en: "Rigorous, loves data" }, tags: ["data"] },
   ],
@@ -172,15 +173,15 @@ window.CV_DATA = {
         { name: "Scrum · planning poker", tags: ["agile", "pm", "po"] },
         { name: "Kanban", tags: ["agile", "pm"] },
         { name: { fr: "Cahier des charges · specs", en: "Requirements · specs" }, tags: ["po", "pm", "client"] },
+        { name: { fr: "Conduite du changement", en: "Change management" }, tags: ["pm", "po", "client", "agile", "public"] },
         { name: { fr: "Pilotage d'éditeurs & prestataires", en: "Vendor & contractor management" }, tags: ["pm", "public"] },
         { name: { fr: "Urbanisme SI · architecture", en: "IS architecture" }, tags: ["lead", "pm"] },
       ],
     },
     {
       id: "ai", label: { fr: "IA & R&D", en: "AI & R&D" }, icon: "✦",
-      // TODO: précise les outils IA que tu utilises (ChatGPT, Claude, Copilot, Cursor, Mistral…)
       items: [
-        { name: { fr: "Vibe coding (VS Code + IA)", en: "Vibe coding (VS Code + AI)" }, tags: ["ai", "dev"] },
+        { name: { fr: "Vibe coding : Claude Code (Claude Opus 5.5)", en: "Vibe coding: Claude Code (Claude Opus 5.5)" }, tags: ["ai", "dev", "lead"] },
         { name: { fr: "Documentation & specs assistées par IA", en: "AI-assisted docs & specs" }, tags: ["ai", "po", "doc"] },
         { name: { fr: "Prompting pour le code, les tests et la doc", en: "Prompting for code, tests and docs" }, tags: ["ai", "qa"] },
         { name: "Home Assistant · IoT", tags: ["ai"] },
@@ -211,14 +212,21 @@ window.CV_DATA = {
       contract: { fr: "CDI", en: "Permanent" },
       era: "main",
       highlights: [
-        { text: { fr: "Mise en place de **GitLab** comme outil central : versioning, workflows, collaboration entre équipes et **pipelines CI/CD**", en: "Rolled out **GitLab** as the central tool: versioning, workflows, cross-team collaboration and **CI/CD pipelines**" }, tags: ["core"] },
+        { text: { fr: "Au quotidien **aux côtés des équipes métier** : je les aide à formuler leur besoin, on écrit **les specs ensemble**, je les accompagne jusqu'à la **recette** et je transmets **en anglais** aux équipes de dev", en: "Working **side by side with business teams** every day: I help them express their needs, we write **the specs together**, I support them through **acceptance testing** and hand over **in English** to the dev teams" }, tags: ["core"] },
+        { text: { fr: "**Conduite du changement** : adoption de **GitLab** comme outil central (versioning, workflows, **CI/CD**), formation et accompagnement des équipes techniques **et métier** dans la prise en main", en: "**Change management**: rolled out **GitLab** as the central tool (versioning, workflows, **CI/CD**), trained and coached technical **and business** teams through adoption" }, tags: ["core"] },
         { text: { fr: "Pilotage de projets web de bout en bout avec un DevOps : déploiements **Jenkins**, logs **Grafana**, e-mails hors prod avec **Mailcatcher**", en: "End-to-end delivery of web projects with a DevOps engineer: **Jenkins** deployments, **Grafana** logs, **Mailcatcher** for non-prod e-mails" }, tags: ["pm", "devops", "lead"] },
-        { text: { fr: "Aide au métier pour rédiger tickets et **specs**, puis transmission **en anglais** aux équipes de dev", en: "Helping business teams write tickets and **specs**, then handing them over **in English** to the dev teams" }, tags: ["pm", "po", "agile", "client"] },
         { text: { fr: "**Revue de code** des livrables, suivi et correction des **audits de sécurité**", en: "**Code review** of deliverables, follow-up and remediation of **security audits**" }, tags: ["lead", "dev", "security", "qa", "health", "public"] },
         { text: { fr: "**Recettes MOE** et accompagnement des recettes MOA", en: "**QA testing** and support for **user acceptance testing**" }, tags: ["qa", "pm", "po", "client"] },
         { text: { fr: "Suivi des évolutions fonctionnelles et techniques", en: "Tracking functional and technical changes" }, tags: ["pm", "po"] },
       ],
       projects: [
+        {
+          name: { fr: "Thot : un CRM complet, conçu et développé seul avec l'IA", en: "Thot: a full CRM, designed and built solo with AI" },
+          icon: "🤖",
+          text: { fr: "Mon dernier projet : un **CRM complet** conçu et développé **seul**, en **vibe coding avec Claude Opus 5.5** (Anthropic). Architecture moderne et **modulaire** : **API** + **PWA**, beaucoup de **tests unitaires et E2E**, **Mailpit** pour les e-mails et **Buggregator** pour le debug et la traque du code mort. Un chantier chiffré pour une équipe sur plusieurs mois, livré en **quelques semaines**.", en: "My latest project: a **full CRM** designed and built **solo**, **vibe coding with Claude Opus 5.5** (Anthropic). Modern, **modular** architecture: **API** + **PWA**, extensive **unit and E2E tests**, **Mailpit** for e-mails and **Buggregator** for debugging and hunting dead code. A job estimated for a team over several months, delivered in **a few weeks**." },
+          stack: ["PHP 8.5", "Symfony 7.4 LTS", "API", "PWA", "Claude Opus 5.5", { fr: "Tests unitaires & E2E", en: "Unit & E2E tests" }],
+          tags: ["core", "ai", "dev", "lead", "qa"],
+        },
         {
           name: { fr: "Galien : CRM multi-projets pour KAM terrain", en: "Galien: multi-project CRM for field KAMs" },
           icon: "💼",
@@ -300,9 +308,9 @@ window.CV_DATA = {
           tags: ["core", "legacy", "public"],
         },
         {
-          name: { fr: "GitLab : adoption dans le SI", en: "GitLab: company-wide adoption" },
+          name: { fr: "GitLab : conduite du changement dans le SI", en: "GitLab: change management across the organisation" },
           icon: "🦊",
-          text: { fr: "Installation, puis **formation Git** des équipes (CP, système, infra) et des **comptables** pour la recette. Doc enrichie d'un **schéma d'architecture dynamique** généré par un outil **open source que j'ai développé**.", en: "Installed it, then ran **Git training** for teams (PMs, sysadmins, infra) and for **accountants** doing acceptance testing. Documentation enhanced with a **dynamic architecture diagram** generated by an **open-source tool I built**." },
+          text: { fr: "Installation, puis **accompagnement au changement** et **formation Git** des équipes (CP, système, infra) et des **comptables** pour la recette. Doc enrichie d'un **schéma d'architecture dynamique** généré par un outil **open source que j'ai développé**.", en: "Installed it, then led **change management** and **Git training** for teams (PMs, sysadmins, infra) and for **accountants** doing acceptance testing. Documentation enhanced with a **dynamic architecture diagram** generated by an **open-source tool I built**." },
           stack: ["GitLab", "Git", "Open source"],
           tags: ["core", "client"],
         },
@@ -343,7 +351,7 @@ window.CV_DATA = {
       intro: { fr: "Maintenance et développement des sites de la DILA : **BOAMP** et **BODACC** (eZ Publish 4.6, migration vers eZ 6).", en: "Maintenance and development of DILA's websites: **BOAMP** (public procurement notices) and **BODACC** (official company announcements), on eZ Publish 4.6 with a migration to eZ 6." },
       highlights: [
         { text: { fr: "**Encadrement** de 2 apprentis et de prestataires Capgemini, sur site et à distance", en: "**Managed** 2 apprentices and Capgemini contractors, on site and remotely" }, tags: ["core"] },
-        { text: { fr: "Mise en place de **GitLab** (versioning, tickets, wiki) et **migration SVN → Git**", en: "Rolled out **GitLab** (versioning, tickets, wiki) and **migrated SVN → Git**" }, tags: ["devops", "lead", "pm", "doc", "legacy"] },
+        { text: { fr: "Mise en place de **GitLab** (versioning, tickets, wiki), **migration SVN → Git** et accompagnement des équipes au changement", en: "Rolled out **GitLab** (versioning, tickets, wiki), **migrated SVN → Git** and coached teams through the change" }, tags: ["devops", "lead", "pm", "doc", "legacy", "client"] },
         { text: { fr: "Remplacement du moteur de recherche Exalead par **Elasticsearch**. Refonte de l'indexation des flux de fichiers **XML**", en: "Replaced the Exalead search engine with **Elasticsearch**. Redesigned the indexing of **XML** file feeds" }, tags: ["data", "dev", "lead", "legacy"] },
         { text: { fr: "Architecture des futurs projets **JO 2018** : Symfony 3.4, Elasticsearch 6.1, bundles et héritage pour mutualiser le code, **API-first prêt pour l'open data**", en: "Architecture of the new **Official Journal (JO) 2018** projects: Symfony 3.4, Elasticsearch 6.1, shared bundles and inheritance, **API-first, open-data ready**" }, tags: ["lead", "dev", "data", "public"] },
         { text: { fr: "POC **JAMstack** (Hugo, Netlify, Directus) et POC **API Platform**", en: "**JAMstack** POC (Hugo, Netlify, Directus) and **API Platform** POC" }, tags: ["dev", "lead", "ai"] },
@@ -495,6 +503,7 @@ window.CV_DATA = {
   /* ------------------------------------------------------------------ */
   /* Side projects / labo perso                                          */
   lab: [
+    { text: { fr: "**Vibe coding** : apps et jeux publiés (quittances de loyer, états des lieux hors ligne, PWA…) sur `v20100t.github.io/vibecoding`", en: "**Vibe coding**: published apps and games (rent receipts, offline inventory PWA…) at `v20100t.github.io/vibecoding`" }, tags: ["core"] },
     { text: { fr: "Domotique : **Home Assistant**, Raspberry Pi, Arduino, IoT", en: "Home automation: **Home Assistant**, Raspberry Pi, Arduino, IoT" }, tags: ["core"] },
     { text: { fr: "Outil **open source** de schémas d'architecture dynamiques (extraits de DAT)", en: "**Open-source** tool generating dynamic architecture diagrams" }, tags: ["core"] },
     { text: { fr: "Temps réel : Node.js, Socket.IO, ReactPHP", en: "Real-time: Node.js, Socket.IO, ReactPHP" }, tags: ["dev", "ai"] },
@@ -516,12 +525,12 @@ window.CV_DATA = {
       title: { fr: "Chef de projet technique web", en: "Technical Project Manager (web)" },
       tagline: { fr: "Je fais le lien entre le métier, les devs et la prod.", en: "I connect the business, the developers and production." },
       pitch: {
-        fr: "Chef de projet technique en **full remote depuis 2020**, ancien développeur et lead dev, avec près de 20 ans de web. Je pilote de bout en bout des applications **PHP / Symfony** critiques (santé, secteur public) avec des équipes **offshore en anglais** : specs, CI/CD, revue de code, recette, sécurité. Curieux, j'utilise l'**IA** pour accélérer la doc et les specs.",
-        en: "Technical project manager, **fully remote since 2020**, former developer and lead dev with almost 20 years in web. I run business-critical **PHP / Symfony** applications end to end (healthcare, public sector) with **offshore teams, in English**: specs, CI/CD, code review, testing, security. Naturally curious, I use **AI** to speed up documentation and specs.",
+        fr: "Chef de projet technique en **full remote depuis 2020**, ancien développeur et lead dev, avec près de 20 ans de web. Je pilote de bout en bout des applications **PHP / Symfony** critiques (santé, secteur public) avec des équipes **offshore en anglais** : specs, CI/CD, revue de code, recette, sécurité. Au quotidien **aux côtés du métier**, je l'aide à formuler son besoin et l'accompagne jusqu'à la recette. Dernier projet : un **CRM complet développé seul avec l'IA**.",
+        en: "Technical project manager, **fully remote since 2020**, former developer and lead dev with almost 20 years in web. I run business-critical **PHP / Symfony** applications end to end (healthcare, public sector) with **offshore teams, in English**: specs, CI/CD, code review, testing, security. I work **side by side with the business** every day, from needs to acceptance. Latest project: a **full CRM built solo with AI**.",
       },
       focus: ["pm", "po", "lead", "devops", "qa", "agile", "security", "client", "ai"],
       skillOrder: ["pm", "devops", "qa", "stack", "data", "ai"],
-      keywords: { fr: ["Gestion de projet", "MOE / MOA", "CI/CD", "Symfony", "Équipes offshore", "Agile", "Recette", "Sécurité applicative"], en: ["Project management", "Delivery", "CI/CD", "Symfony", "Offshore teams", "Agile", "QA", "Application security"] },
+      keywords: { fr: ["Gestion de projet", "MOE / MOA", "CI/CD", "Symfony", "Équipes offshore", "Agile", "Recette", "Sécurité applicative", "Conduite du changement"], en: ["Project management", "Delivery", "CI/CD", "Symfony", "Offshore teams", "Agile", "QA", "Application security", "Change management"] },
       jobTitles: {
         fr: ["Chef de projet technique", "Chef de projet web", "Chef de projet IT / informatique", "Chef de projet digital", "Responsable de projet applicatif", "Chef de projet MOE", "Coordinateur technique", "Responsable delivery"],
         en: ["Technical Project Manager", "IT Project Manager", "Web Project Manager", "Digital Project Manager", "Delivery Manager", "Technical Program Manager", "Application Manager"],
@@ -534,12 +543,12 @@ window.CV_DATA = {
       title: { fr: "Tech Lead PHP / Symfony", en: "PHP / Symfony Tech Lead" },
       tagline: { fr: "De Symfony 1.4 à 7.4 LTS : j'ai tout vu, j'ai tout migré.", en: "From Symfony 1.4 to 7.4 LTS: seen it all, migrated it all." },
       pitch: {
-        fr: "Développeur puis lead dev depuis **2004**, j'ai connu toutes les versions de **Symfony** et mené des migrations de **PHP 5 sans framework vers PHP 8.4 / Symfony 7.4 LTS**. Je conçois des architectures **API-first**, j'installe les pratiques qui tiennent dans la durée (Git flow, **CI/CD**, revue de code, **tests automatisés**) et j'encadre des équipes, en France comme en Roumanie. Au quotidien, je code avec l'**IA** (vibe coding).",
-        en: "Developer then lead dev since **2004**, I have worked with every version of **Symfony** and led migrations from **framework-less PHP 5 to PHP 8.4 / Symfony 7.4 LTS**. I design **API-first** architectures, set up practices that last (Git flow, **CI/CD**, code review, **automated tests**) and lead teams in France and Romania. Day to day, I code with **AI** (vibe coding).",
+        fr: "Développeur puis lead dev depuis **2004**, j'ai connu toutes les versions de **Symfony** et mené des migrations de **PHP 5 sans framework vers PHP 8.4 / Symfony 7.4 LTS**. Je conçois des architectures **API-first**, j'installe les pratiques qui tiennent dans la durée (Git flow, **CI/CD**, revue de code, **tests automatisés**) et j'encadre des équipes, en France comme en Roumanie. Dernier projet : un **CRM complet en PHP 8.5 / Symfony LTS**, API + PWA, très testé, développé **seul avec Claude** en quelques semaines.",
+        en: "Developer then lead dev since **2004**, I have worked with every version of **Symfony** and led migrations from **framework-less PHP 5 to PHP 8.4 / Symfony 7.4 LTS**. I design **API-first** architectures, set up practices that last (Git flow, **CI/CD**, code review, **automated tests**) and lead teams in France and Romania. Latest project: a **full CRM on PHP 8.5 / Symfony LTS**, API + PWA, heavily tested, built **solo with Claude** in a few weeks.",
       },
       focus: ["lead", "dev", "legacy", "devops", "qa", "data", "security", "ai"],
       skillOrder: ["stack", "devops", "qa", "data", "ai", "pm"],
-      keywords: { fr: ["PHP 8.4", "Symfony 7.4", "API Platform", "Architecture", "Code review", "CI/CD", "Tests", "Elasticsearch", "Migration legacy"], en: ["PHP 8.4", "Symfony 7.4", "API Platform", "Architecture", "Code review", "CI/CD", "Testing", "Elasticsearch", "Legacy migration"] },
+      keywords: { fr: ["PHP 8.4", "Symfony 7.4", "API Platform", "Architecture", "Code review", "CI/CD", "Tests", "Elasticsearch", "Migration legacy", "PHP 8.5", "Vibe coding"], en: ["PHP 8.4", "Symfony 7.4", "API Platform", "Architecture", "Code review", "CI/CD", "Testing", "Elasticsearch", "Legacy migration", "PHP 8.5", "Vibe coding"] },
       jobTitles: {
         fr: ["Tech Lead PHP", "Lead développeur Symfony", "Développeur PHP senior", "Référent technique", "Architecte applicatif PHP", "Lead dev back-end"],
         en: ["PHP Tech Lead", "Lead PHP Developer", "Senior Symfony Developer", "Senior Backend Engineer (PHP)", "Staff Engineer", "Software Architect"],
@@ -594,7 +603,7 @@ window.CV_DATA = {
       },
       focus: ["po", "pm", "agile", "client", "qa", "data", "ai", "doc"],
       skillOrder: ["pm", "qa", "data", "ai", "stack", "devops"],
-      keywords: { fr: ["Product Owner", "User stories", "Backlog", "Cahier des charges", "Scrum", "Kanban", "Recette MOA", "Jira", "Anglais"], en: ["Product Owner", "User stories", "Backlog", "Requirements", "Scrum", "Kanban", "UAT", "Jira", "English"] },
+      keywords: { fr: ["Product Owner", "User stories", "Backlog", "Cahier des charges", "Scrum", "Kanban", "Recette MOA", "Jira", "Anglais", "Conduite du changement"], en: ["Product Owner", "User stories", "Backlog", "Requirements", "Scrum", "Kanban", "UAT", "Jira", "English", "Change management"] },
       jobTitles: {
         fr: ["Product Owner", "Product Owner technique", "Chef de projet AMOA", "Business Analyst", "Chef de produit technique", "Analyste fonctionnel", "Proxy PO"],
         en: ["Product Owner", "Technical Product Owner", "Business Analyst", "Technical Product Manager", "Functional Analyst", "Requirements Engineer"],
@@ -607,12 +616,12 @@ window.CV_DATA = {
       title: { fr: "Scrum Master / Delivery Manager", en: "Scrum Master / Delivery Manager" },
       tagline: { fr: "Des équipes distribuées qui livrent, sans réunionite.", en: "Distributed teams that ship, without meeting overload." },
       pitch: {
-        fr: "J'anime des équipes agiles depuis **2013** : stand-ups, **planning poker**, suivi de sprints et **Kanban**. Depuis 2021, je fais livrer en **full remote** une équipe de dev **en Roumanie, en anglais**, sur des produits santé et secteur public : backlog clair, specs prêtes, **CI/CD** et **recettes** qui ne bloquent pas. Ancien développeur, je comprends les contraintes des devs et je sais lever les blocages techniques.",
-        en: "I have been running agile teams since **2013**: stand-ups, **planning poker**, sprint tracking and **Kanban**. Since 2021 I have been driving delivery, **fully remote**, for a dev team **in Romania, in English**, on healthcare and public-sector products: clear backlog, ready specs, **CI/CD** and **testing** that don't block. As a former developer, I understand developers' constraints and can unblock technical issues.",
+        fr: "J'anime des équipes agiles depuis **2013** : stand-ups, **planning poker**, suivi de sprints et **Kanban**. Depuis 2021, je fais livrer en **full remote** une équipe de dev **en Roumanie, en anglais**, sur des produits santé et secteur public : backlog clair, specs prêtes, **CI/CD** et **recettes** qui ne bloquent pas. Ancien développeur, je comprends les contraintes des devs ; proche du métier, j'**accompagne le changement** (adoption de GitLab dans 3 organisations).",
+        en: "I have been running agile teams since **2013**: stand-ups, **planning poker**, sprint tracking and **Kanban**. Since 2021 I have been driving delivery, **fully remote**, for a dev team **in Romania, in English**, on healthcare and public-sector products: clear backlog, ready specs, **CI/CD** and **testing** that don't block. As a former developer I understand developers' constraints; close to the business, I **drive change** (GitLab adoption in 3 organisations).",
       },
       focus: ["agile", "pm", "po", "lead", "client", "qa", "doc", "devops"],
       skillOrder: ["pm", "qa", "devops", "stack", "data", "ai"],
-      keywords: { fr: ["Scrum", "Kanban", "Delivery", "Équipes distribuées", "Offshore", "Amélioration continue", "Jira", "GitLab", "Anglais"], en: ["Scrum", "Kanban", "Delivery", "Distributed teams", "Offshore", "Continuous improvement", "Jira", "GitLab", "Remote-first"] },
+      keywords: { fr: ["Scrum", "Kanban", "Delivery", "Équipes distribuées", "Offshore", "Amélioration continue", "Jira", "GitLab", "Anglais", "Conduite du changement"], en: ["Scrum", "Kanban", "Delivery", "Distributed teams", "Offshore", "Continuous improvement", "Jira", "GitLab", "Remote-first", "Change management"] },
       jobTitles: {
         fr: ["Scrum Master", "Delivery Manager", "Agile Coach (junior)", "Chef de projet agile", "Release Train Engineer", "Responsable delivery offshore"],
         en: ["Scrum Master", "Delivery Manager", "Agile Delivery Lead", "Agile Project Manager", "Release Manager", "Engineering Program Manager"],
@@ -644,12 +653,12 @@ window.CV_DATA = {
       title: { fr: "Intégrateur IA & automatisation", en: "AI Integration & Automation Engineer" },
       tagline: { fr: "Geek depuis toujours, l'IA est mon nouveau terrain de jeu, avec près de 20 ans de prod derrière moi.", en: "A lifelong geek: AI is my new playground, backed by almost 20 years in production." },
       pitch: {
-        fr: "Développeur, lead dev puis chef de projet technique, j'intègre l'**IA générative** dans le quotidien des équipes : **vibe coding**, génération de tests, **doc et cahiers des charges assistés par IA**. Mon atout : faire passer un POC en production (**CI/CD, sécurité, recette**) tout en parlant au métier. Côté perso : **Home Assistant, Raspberry Pi, Arduino**.",
-        en: "Developer, lead dev and then technical PM, I bring **generative AI** into teams' daily work: **vibe coding**, test generation, **AI-assisted documentation and requirements**. My edge: taking a POC to production (**CI/CD, security, testing**) while talking to the business. On the side: **Home Assistant, Raspberry Pi, Arduino**.",
+        fr: "Développeur, lead dev puis chef de projet technique, j'intègre l'**IA générative** dans le quotidien des équipes : **vibe coding**, génération de tests, **doc et cahiers des charges assistés par IA**. Dernière preuve : **Thot**, un CRM complet (API, PWA, tests unitaires et E2E) développé **seul avec Claude Opus 5.5**, livré en quelques semaines au lieu de plusieurs mois. Mon atout : faire passer un POC en production (**CI/CD, sécurité, recette**) tout en parlant au métier. Côté perso : **Home Assistant, Raspberry Pi, Arduino**.",
+        en: "Developer, lead dev and then technical PM, I bring **generative AI** into teams' daily work: **vibe coding**, test generation, **AI-assisted documentation and requirements**. Latest proof: **Thot**, a full CRM (API, PWA, unit and E2E tests) built **solo with Claude Opus 5.5**, delivered in a few weeks instead of several months. My edge: taking a POC to production (**CI/CD, security, testing**) while talking to the business. On the side: **Home Assistant, Raspberry Pi, Arduino**.",
       },
       focus: ["ai", "dev", "devops", "po", "doc", "data"],
       skillOrder: ["ai", "stack", "data", "devops", "qa", "pm"],
-      keywords: { fr: ["IA générative", "Prompt engineering", "Automatisation", "Vibe coding", "Python", "Node.js", "PHP / Symfony", "API", "IoT"], en: ["Generative AI", "Prompt engineering", "Automation", "Vibe coding", "Python", "Node.js", "PHP / Symfony", "APIs", "IoT"] },
+      keywords: { fr: ["IA générative", "Prompt engineering", "Automatisation", "Vibe coding", "Python", "Node.js", "PHP / Symfony", "API", "IoT", "Claude Code", "PWA"], en: ["Generative AI", "Prompt engineering", "Automation", "Vibe coding", "Python", "Node.js", "PHP / Symfony", "APIs", "IoT", "Claude Code", "PWA"] },
       jobTitles: {
         fr: ["Intégrateur IA", "Ingénieur IA générative", "Consultant IA / automatisation", "Développeur IA", "Chef de projet IA", "AI Champion / référent IA"],
         en: ["AI Integration Engineer", "AI Automation Engineer", "GenAI Engineer", "AI Solutions Engineer", "AI Product Engineer", "AI Project Manager"],
@@ -680,13 +689,13 @@ window.CV_DATA = {
       title: { fr: "Chef de projet IT santé & pharma", en: "IT Project Manager, Healthcare & Pharma" },
       tagline: { fr: "CRM pharma, ligne d'aide nationale, facturation de soignants : la santé, c'est mon quotidien depuis 2021.", en: "Pharma CRM, national helpline, clinician billing: healthcare has been my daily work since 2021." },
       pitch: {
-        fr: "Depuis 2021, je pilote en **full remote** des applications du **secteur santé** : le CRM **Galien** des Key Account Managers, la reprise du CRM **Boehringer** iSale, la plateforme **Tabac Info Service** des téléconseillers et tabacologues, la refonte de la **facturation des tabacologues** et son **reporting Power BI**. J'accompagne le métier, je fais le lien avec une équipe de dev offshore **en anglais** et je garantis la qualité : **recettes, sécurité, CI/CD**.",
-        en: "Since 2021 I have been running **healthcare** applications, **fully remote**: the **Galien** CRM for Key Account Managers, the takeover of **Boehringer**'s iSale CRM, the **Tabac Info Service** platform for France's national quitline agents and specialists, the rewrite of the **specialists' billing** tool and its **Power BI reporting**. I support business teams, work with an offshore dev team **in English** and guarantee quality: **testing, security, CI/CD**.",
+        fr: "Depuis 2021, je pilote en **full remote** des applications du **secteur santé** : le CRM **Galien** des Key Account Managers, la reprise du CRM **Boehringer** iSale, la plateforme **Tabac Info Service** des téléconseillers et tabacologues, la refonte de la **facturation des tabacologues** et son **reporting Power BI**. Je travaille au quotidien **aux côtés du métier** (besoin, specs, recette), je fais le lien avec une équipe de dev offshore **en anglais** et je garantis la qualité : **recettes, sécurité, CI/CD**.",
+        en: "Since 2021 I have been running **healthcare** applications, **fully remote**: the **Galien** CRM for Key Account Managers, the takeover of **Boehringer**'s iSale CRM, the **Tabac Info Service** platform for France's national quitline agents and specialists, the rewrite of the **specialists' billing** tool and its **Power BI reporting**. I work **side by side with business teams** every day (needs, specs, acceptance), with an offshore dev team **in English** and guarantee quality: **testing, security, CI/CD**.",
       },
       focus: ["health", "pm", "po", "client", "qa", "security", "data", "agile"],
       hot: ["pm", "po", "qa"],
       skillOrder: ["pm", "qa", "data", "devops", "stack", "ai"],
-      keywords: { fr: ["Santé", "Pharma", "CRM", "KAM", "Chef de projet", "Recette", "Sécurité des données", "Power BI", "Offshore"], en: ["Healthcare", "Pharma", "CRM", "KAM", "Project management", "UAT", "Data security", "Power BI", "Offshore"] },
+      keywords: { fr: ["Santé", "Pharma", "CRM", "KAM", "Chef de projet", "Recette", "Sécurité des données", "Power BI", "Offshore", "Conduite du changement"], en: ["Healthcare", "Pharma", "CRM", "KAM", "Project management", "UAT", "Data security", "Power BI", "Offshore", "Change management"] },
       jobTitles: {
         fr: ["Chef de projet IT santé", "Chef de projet CRM pharma", "Chef de projet e-santé", "Chef de projet digital santé", "Responsable applicatif santé", "Chef de projet SI hospitalier / santé publique"],
         en: ["Healthcare IT Project Manager", "Pharma CRM Project Manager", "Digital Health Project Manager", "Life Sciences IT PM", "Healthcare Application Manager", "Commercial Excellence / CRM Manager"],
@@ -705,7 +714,7 @@ window.CV_DATA = {
       focus: ["public", "pm", "security", "legacy", "qa", "devops", "po", "client"],
       hot: ["pm", "security", "qa"],
       skillOrder: ["pm", "qa", "devops", "data", "stack", "ai"],
-      keywords: { fr: ["Secteur public", "Administration", "Pilotage prestataires", "Marchés publics", "MCO", "Sécurité / audits", "Open data", "Migration", "GitLab"], en: ["Public sector", "Government", "Vendor management", "Public procurement", "Run & maintenance", "Security audits", "Open data", "Migration", "GitLab"] },
+      keywords: { fr: ["Secteur public", "Administration", "Pilotage prestataires", "Marchés publics", "MCO", "Sécurité / audits", "Open data", "Migration", "GitLab", "Conduite du changement"], en: ["Public sector", "Government", "Vendor management", "Public procurement", "Run & maintenance", "Security audits", "Open data", "Migration", "GitLab", "Change management"] },
       jobTitles: {
         fr: ["Chef de projet SI (fonction publique)", "Chef de projet informatique territorial", "Ingénieur territorial SI", "Chef de projet numérique public", "Chef de projet applicatif administration", "Consultant secteur public (ESN)"],
         en: ["Public Sector IT Project Manager", "GovTech Project Manager", "Government IT Delivery Manager", "Public Sector Consultant", "Digital Government PM"],
@@ -718,13 +727,13 @@ window.CV_DATA = {
       title: { fr: "Solutions Engineer / Technical Account Manager", en: "Solutions Engineer / Technical Account Manager" },
       tagline: { fr: "Je parle au client comme au dev, en français comme en anglais.", en: "I talk to clients and developers alike, in French and in English." },
       pitch: {
-        fr: "Près de 20 ans de technique (PHP, Symfony, SQL, CI/CD) et un vrai goût pour **l'accompagnement** : j'aide les équipes métier à formuler leur besoin, je **forme** les utilisateurs (Git / GitLab, jusqu'aux comptables), j'organise les **recettes** et je fais le lien **en anglais** avec les équipes de dev. Je sais **expliquer simplement** une base technique, par exemple avec un **reporting Power BI 100 % en français** pour un client public. Full remote depuis 2020.",
-        en: "Almost 20 years of hands-on tech (PHP, Symfony, SQL, CI/CD) and a genuine taste for **helping clients**: I help business teams express their needs, **train** users (Git / GitLab, even accountants), run **acceptance testing** and act as the link, **in English**, with dev teams. I can **explain technical systems simply**, for example through **Power BI reporting fully in French** for a public-sector client. Fully remote since 2020.",
+        fr: "Près de 20 ans de technique (PHP, Symfony, SQL, CI/CD) et un vrai goût pour **l'accompagnement** : j'aide les équipes métier à formuler leur besoin, je **conduis le changement** et je forme les utilisateurs (Git / GitLab, jusqu'aux comptables), j'organise les **recettes** et je fais le lien **en anglais** avec les équipes de dev. Je sais **expliquer simplement** une base technique, par exemple avec un **reporting Power BI 100 % en français** pour un client public. Full remote depuis 2020.",
+        en: "Almost 20 years of hands-on tech (PHP, Symfony, SQL, CI/CD) and a genuine taste for **helping clients**: I help business teams express their needs, **drive change** and train users (Git / GitLab, even accountants), run **acceptance testing** and act as the link, **in English**, with dev teams. I can **explain technical systems simply**, for example through **Power BI reporting fully in French** for a public-sector client. Fully remote since 2020.",
       },
       focus: ["client", "po", "doc", "qa", "data", "dev", "devops", "ai"],
       hot: ["client", "po", "doc"],
       skillOrder: ["pm", "stack", "data", "qa", "devops", "ai"],
-      keywords: { fr: ["Relation client", "Avant-vente technique", "Onboarding", "Formation", "Intégration", "API", "SQL", "Anglais", "Remote"], en: ["Customer success", "Pre-sales", "Onboarding", "Training", "Integrations", "APIs", "SQL", "Bilingual FR/EN", "Remote"] },
+      keywords: { fr: ["Relation client", "Avant-vente technique", "Onboarding", "Formation", "Intégration", "API", "SQL", "Anglais", "Remote", "Conduite du changement"], en: ["Customer success", "Pre-sales", "Onboarding", "Training", "Integrations", "APIs", "SQL", "Bilingual FR/EN", "Remote", "Change management"] },
       jobTitles: {
         fr: ["Solutions Engineer", "Technical Account Manager", "Ingénieur avant-vente", "Customer Success Manager technique", "Consultant intégration", "Ingénieur support N3"],
         en: ["Solutions Engineer", "Technical Account Manager", "Sales Engineer", "Technical Customer Success Manager", "Implementation Consultant", "Integration Engineer"],
