@@ -1,0 +1,8 @@
+*.pdf
+*.doc
+*.docx
+logos_extraits/
+pdf/
+export-pdf.ps1
+.claude/
+js/private.js
