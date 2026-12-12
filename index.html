@@ -13,19 +13,9 @@
 <body class="menu-page">
   <header class="menu-head">
     <h1 id="who">Vincent NAGO</h1>
-    <p>Un seul fichier de données (<code>js/data.js</code>), plusieurs CV ciblés, en français et en anglais. Pour chaque profil, la liste des intitulés de postes qu'il couvre : cherche l'intitulé de l'offre, et envoie le CV correspondant.</p>
   </header>
 
   <main id="menu" class="menu-grid"></main>
-
-  <footer class="menu-foot">
-    <h2>Export PDF</h2>
-    <ol>
-      <li>Bouton <b>PDF</b> d'une carte, ou <b>Ctrl + P</b> sur un CV.</li>
-      <li>Destination « Enregistrer au format PDF », format <b>A4</b>, marges <b>Aucune</b> (la page gère ses marges), cocher <b>Graphiques d'arrière-plan</b>, décocher en-têtes et pieds de page.</li>
-      <li>Ou tous les CV d'un coup (FR + EN) : <code>powershell -ExecutionPolicy Bypass -File export-pdf.ps1</code> → dossier <code>pdf/</code>.</li>
-    </ol>
-  </footer>
 
   <script src="js/data.js"></script>
   <script src="js/private.js" onerror="this.remove()"></script>
